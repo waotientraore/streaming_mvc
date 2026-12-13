@@ -24,7 +24,7 @@
    └──────────────────────────────────┘◄─────────────────────┘
 ```
 
-![Écran d'accueil](screenshots/accueil.png)
+![Écran de principal](screenshots/principal.png)
 ![Écran de detail](screenshots/detail1.png)
 ![Écran de detail](screenshots/detail2.png)
 ![Écran de detail](screenshots/detail3.png)
