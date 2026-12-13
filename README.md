@@ -24,6 +24,13 @@
    └──────────────────────────────────┘◄─────────────────────┘
 ```
 
+![Écran d'accueil](screenshots/accueil.png)
+![Écran de detail](screenshots/detail1.png)
+![Écran de detail](screenshots/detail2.png)
+![Écran de detail](screenshots/detail3.png)
+![Écran de detail](screenshots/detail4.png)
+
+
 ## Exécuter l'application
 
 1. `flutter pub get`
